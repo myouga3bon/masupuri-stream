@@ -39,4 +39,4 @@ const box=s=>`<section class="box"><div class="hd"><a class="ico" href="${s[3]}#
 const show=k=>{rd();document.getElementById('m').innerHTML=S.filter(s=>GRP[k].includes(s[0])).map(box).join('');document.querySelectorAll('.sw button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));try{localStorage.setItem('mps-tab',k)}catch(e){}};
 document.querySelector('.sw').onclick=e=>{const b=e.target.closest('button');if(b){show(b.dataset.k);scrollTo(0,0)}};
 let k0='shakai';try{k0=localStorage.getItem('mps-tab')||k0}catch(e){}if(location.hash==='#rika'||location.hash==='#shakai')k0=location.hash.slice(1);show(k0);let KC=k0;addEventListener('pageshow',()=>show(document.querySelector('.sw button[aria-pressed=true]')?.dataset.k||KC));
-</script></body></html>
+</script><script src="https://myouga3bon.github.io/site-list/hikkoshi.js" defer></script></body></html>
